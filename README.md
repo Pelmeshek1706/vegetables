@@ -288,10 +288,6 @@ Local environment recorded in the notebook:
 ```text
 .
 |-- README.md
-|-- ml-research-tz-smart-scale-produce.md
-|-- edge-ml-smart-scales-fruit-vegetable-recognition.en.md
-|-- scripts/
-|   `-- build_packeat_full_run_notebook.py
 |-- output/
 |   `-- jupyter-notebook/
 |       |-- packeat_variety_full_run_mapak.ipynb

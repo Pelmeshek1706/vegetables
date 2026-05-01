@@ -1,0 +1,66 @@
+class,train,test,val
+apple (fuji),802,100,100
+apple (golden),1266,159,158
+apple (granny),1801,225,226
+apple (ligol),1690,211,212
+apple (red_delicious),1702,213,213
+apple (spartan),1996,249,250
+apricot (armenian),1144,143,143
+apricot (jerdel),655,82,82
+avocado (hass),1425,178,178
+avocado (zutano),1306,163,163
+banana (mini),1170,147,146
+banana (yellow),1372,171,172
+beet (round),1782,222,223
+cabbage (broccoli),790,99,99
+cabbage (cauliflower),1523,190,191
+cabbage (peking),1212,152,151
+cabbage (white),1585,198,198
+carrot,1809,226,227
+corn,1276,160,159
+cucumber (long),1123,141,140
+cucumber (medium),1558,194,195
+daikon,783,98,98
+garlic,1004,126,125
+grape (black),1724,215,216
+grape (green),1181,148,147
+grape (pink),1215,152,152
+grapefruit,324,41,40
+kiwi,1554,194,194
+lemon (orange),1301,163,162
+lemon (yellow),1054,132,131
+lime,1199,150,150
+mango,681,85,85
+melon (torpeda),804,101,100
+nectarine (flat),1506,188,188
+nectarine (round),1723,215,216
+onion (purple),1288,161,161
+onion (white),1177,147,147
+orange,1814,227,227
+pear (conference),565,71,70
+pear (williams_rouge),1568,196,196
+pepper (chili),522,65,65
+pepper (sweet_elonged),1659,207,208
+pepper (sweet_green),1951,244,244
+pepper (sweet_red),1490,186,187
+pepper (sweet_yellow),1422,177,178
+plum (pink),1084,136,135
+plum (purple),1178,147,147
+pomegranate,1079,135,135
+pomelo,1590,199,199
+potato (pink),799,100,100
+potato (yellow),796,100,99
+pumpkin (elonged),787,99,98
+raddish (elonged),387,49,48
+raddish (round),1433,179,179
+salad (green),1721,215,215
+tangerine,523,66,65
+tomato (bull_heart),1705,213,213
+tomato (cherry_red),1747,218,219
+tomato (cherry_yellow),1702,212,213
+tomato (pink),1459,182,183
+tomato (slivka),1398,174,175
+tomato (yellow),1493,186,187
+watermelon (elonged),790,99,98
+zucchini (green),1354,169,170
+zucchini (white),1208,151,151

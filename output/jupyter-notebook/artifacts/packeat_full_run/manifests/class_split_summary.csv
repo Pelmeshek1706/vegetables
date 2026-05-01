@@ -1,0 +1,66 @@
+class,test,train
+apple (fuji),200,802
+apple (golden),348,1235
+apple (granny),520,1732
+apple (ligol),376,1737
+apple (red_delicious),496,1632
+apple (spartan),604,1891
+apricot (armenian),168,1262
+apricot (jerdel),198,621
+avocado (hass),427,1354
+avocado (zutano),240,1392
+banana (mini),352,1111
+banana (yellow),400,1315
+beet (round),540,1687
+cabbage (broccoli),236,752
+cabbage (cauliflower),412,1492
+cabbage (peking),364,1151
+cabbage (white),476,1505
+carrot,548,1714
+corn,380,1215
+cucumber (long),340,1064
+cucumber (medium),434,1513
+daikon,235,744
+garlic,248,1007
+grape (black),520,1635
+grape (green),352,1124
+grape (pink),287,1232
+grapefruit,0,405
+kiwi,368,1574
+lemon (orange),148,1478
+lemon (yellow),316,1001
+lime,335,1164
+mango,192,659
+melon (torpeda),128,877
+nectarine (flat),324,1558
+nectarine (round),448,1706
+onion (purple),272,1338
+onion (white),356,1115
+orange,373,1895
+pear (conference),124,582
+pear (williams_rouge),372,1588
+pepper (chili),68,584
+pepper (sweet_elonged),460,1614
+pepper (sweet_green),588,1851
+pepper (sweet_red),332,1531
+pepper (sweet_yellow),435,1342
+plum (pink),164,1191
+plum (purple),219,1253
+pomegranate,312,1037
+pomelo,352,1636
+potato (pink),236,763
+potato (yellow),236,759
+pumpkin (elonged),236,748
+raddish (elonged),116,368
+raddish (round),415,1376
+salad (green),516,1635
+tangerine,156,498
+tomato (bull_heart),488,1643
+tomato (cherry_red),404,1780
+tomato (cherry_yellow),508,1619
+tomato (pink),424,1400
+tomato (slivka),403,1344
+tomato (yellow),444,1422
+watermelon (elonged),224,763
+zucchini (green),400,1293
+zucchini (white),330,1180

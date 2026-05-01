@@ -1,0 +1,66 @@
+class,species,variety,taxon_class,taxon_order,taxon_family,taxon_genus,taxon_species
+apple (fuji),apple,fuji,Magnoliopsida,Rosales,Rosaceae,Ìalus,Malus domestica
+apple (golden),apple,golden,Magnoliopsida,Rosales,Rosaceae,Ìalus,Malus domestica
+apple (granny),apple,granny,Magnoliopsida,Rosales,Rosaceae,Ìalus,
+apple (ligol),apple,ligol,Magnoliopsida,Rosales,Rosaceae,Ìalus,Malus domestica
+apple (red_delicious),apple,red_delicious,Magnoliopsida,Rosales,Rosaceae,Ìalus,Malus domestica
+apple (spartan),apple,spartan,Magnoliopsida,Rosales,Rosaceae,Ìalus,Malus domestica
+apricot (armenian),apricot,armenian,Magnoliopsida,Rosales,Rosaceae,Prunus,Prunus armeniaca
+apricot (jerdel),apricot,jerdel,Magnoliopsida,Rosales,Rosaceae,Prunus,Prunus armeniaca
+avocado (hass),avocado,hass,Magnoliopsida,Laurales,Lauraceae,Persea,Persea americana
+avocado (zutano),avocado,zutano,Magnoliopsida,Laurales,Lauraceae,Persea,Persea americana
+banana (mini),banana,mini,Liliopsida,Zingiberales,Musaceae,Musa,
+banana (yellow),banana,yellow,Liliopsida,Zingiberales,Musaceae,Musa,
+beet (round),beet,round,Magnoliopsida,Caryophyllales,Amaranthaceae,Beta,Beta vulgaris
+cabbage (broccoli),cabbage,broccoli,Magnoliopsida,Brassicales,Brassicaceae,Brassica,Brassica oleracea
+cabbage (cauliflower),cabbage,cauliflower,Magnoliopsida,Brassicales,Brassicaceae,Brassica,Brassica oleracea
+cabbage (peking),cabbage,peking,Magnoliopsida,Brassicales,Brassicaceae,Brassica,Brassica rapa
+cabbage (white),cabbage,white,Magnoliopsida,Brassicales,Brassicaceae,Brassica,Brassica oleracea
+carrot,carrot,carrot,Magnoliopsida,Apiales,Apiaceae,Daucus,Daucus carota
+corn,corn,corn,Liliopsida,Poales,Poaceae,Zea,Zea mays
+cucumber (long),cucumber,long,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucumis,Cucumis sativus
+cucumber (medium),cucumber,medium,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucumis,Cucumis sativus
+daikon,daikon,daikon,Magnoliopsida,Brassicales,Brassicaceae,Raphanus,Raphanus sativus
+garlic,garlic,garlic,Liliopsida,Asparagales,Amaryllidaceae,Allium,Allium sativum
+grape (black),grape,black,Magnoliopsida,Vitales,Vitaceae,Vitis,Vitis vinifera
+grape (green),grape,green,Magnoliopsida,Vitales,Vitaceae,Vitis,Vitis vinifera
+grape (pink),grape,pink,Magnoliopsida,Vitales,Vitaceae,Vitis,Vitis vinifera
+grapefruit,grapefruit,grapefruit,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? aurantium
+kiwi,kiwi,kiwi,Magnoliopsida,Ericales,Actinidiaceae,Actinidia,
+lemon (orange),lemon,orange,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? limon
+lemon (yellow),lemon,yellow,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? limon
+lime,lime,lime,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? aurantiifolia
+mango,mango,mango,Magnoliopsida,Sapindales,Anacardiaceae,Mangifera,
+melon (torpeda),melon,torpeda,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucumis,Cucumis melo
+nectarine (flat),nectarine,flat,Magnoliopsida,Rosales,Rosaceae,Prunus,Prunus persica
+nectarine (round),nectarine,round,Magnoliopsida,Rosales,Rosaceae,Prunus,Prunus persica
+onion (purple),onion,purple,Liliopsida,Asparagales,Amaryllidaceae,Allium,Allium cepa
+onion (white),onion,white,Liliopsida,Asparagales,Amaryllidaceae,Allium,Allium cepa
+orange,orange,orange,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? aurantium
+pear (conference),pear,conference,Magnoliopsida,Rosales,Rosaceae,Pyrus,Pyrus communis
+pear (williams_rouge),pear,williams_rouge,Magnoliopsida,Rosales,Rosaceae,Pyrus,Pyrus communis
+pepper (chili),pepper,chili,Magnoliopsida,Solanales,Solanaceae,Capsicum,Capsicum annuum
+pepper (sweet_elonged),pepper,sweet_elonged,Magnoliopsida,Solanales,Solanaceae,Capsicum,Capsicum annuum
+pepper (sweet_green),pepper,sweet_green,Magnoliopsida,Solanales,Solanaceae,Capsicum,Capsicum annuum
+pepper (sweet_red),pepper,sweet_red,Magnoliopsida,Solanales,Solanaceae,Capsicum,Capsicum annuum
+pepper (sweet_yellow),pepper,sweet_yellow,Magnoliopsida,Solanales,Solanaceae,Capsicum,Capsicum annuum
+plum (pink),plum,pink,Magnoliopsida,Rosales,Rosaceae,Prunus,
+plum (purple),plum,purple,Magnoliopsida,Rosales,Rosaceae,Prunus,
+pomegranate,pomegranate,pomegranate,Magnoliopsida,Myrtales,Lythraceae,Punica,Punica granatum
+pomelo,pomelo,pomelo,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus maxima
+potato (pink),potato,pink,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum tuberosum
+potato (yellow),potato,yellow,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum tuberosum
+pumpkin (elonged),pumpkin,elonged,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita pepo
+raddish (elonged),raddish,elonged,Magnoliopsida,Brassicales,Brassicaceae,Raphanus,Raphanus raphanistrum
+raddish (round),raddish,round,Magnoliopsida,Brassicales,Brassicaceae,Raphanus,Raphanus raphanistrum
+salad (green),salad,green,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca sativa L.
+tangerine,tangerine,tangerine,Magnoliopsida,Sapindales,Rutaceae,Citrus,Citrus ? reticulata
+tomato (bull_heart),tomato,bull_heart,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+tomato (cherry_red),tomato,cherry_red,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+tomato (cherry_yellow),tomato,cherry_yellow,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+tomato (pink),tomato,pink,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+tomato (slivka),tomato,slivka,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+tomato (yellow),tomato,yellow,Magnoliopsida,Solanales,Solanaceae,Solanum,Solanum lycopersicum
+watermelon (elonged),watermelon,elonged,Magnoliopsida,Cucurbitales,Cucurbitaceae,Citrullus,Citrullus lanatus
+zucchini (green),zucchini,green,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita pepo
+zucchini (white),zucchini,white,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita pepo
