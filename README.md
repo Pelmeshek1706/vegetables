@@ -135,13 +135,13 @@ The recorded notebook run used Apple Silicon MPS. Each training epoch took about
 
 PackEat sample preview:
 
-![PackEat train preview](output/jupyter-notebook/artifacts/packeat_full_run/plots/full_train_preview.png)
+![PackEat train preview](images/packeat-train-preview.png)
 
 Validation diagnostics:
 
-![Validation per-class F1](output/jupyter-notebook/artifacts/packeat_full_run/plots/packeat_full_run_val_per_class_f1.png)
+![Validation per-class F1](images/validation-per-class-f1.png)
 
-![Validation confusion matrix](output/jupyter-notebook/artifacts/packeat_full_run/plots/packeat_full_val_confusion_matrix.png)
+![Validation confusion matrix](images/validation-confusion-matrix.png)
 
 ## Inference Examples
 
@@ -156,8 +156,8 @@ The inference helper supports random sampling, explicit class lookup, and direct
 The local demo examples range from about 7 ms to 196 ms for classification on the development machine. Treat these as notebook measurements, not a production SLA. On a real scale terminal, latency must be benchmarked on the target CPU/NPU after quantization.
 
 <p>
-  <img src="output/jupyter-notebook/artifacts/packeat_full_run/plots/inference_apple_fuji.png" alt="Inference apple fuji" width="48%">
-  <img src="output/jupyter-notebook/artifacts/packeat_full_run/plots/inference_grapefruit.png" alt="Inference grapefruit" width="48%">
+  <img src="images/inference-apple-fuji.png" alt="Inference apple fuji" width="48%">
+  <img src="images/inference-grapefruit.png" alt="Inference grapefruit" width="48%">
 </p>
 
 ## Class-Level Validation Quality
